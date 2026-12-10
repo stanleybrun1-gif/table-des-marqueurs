@@ -40,7 +40,7 @@ export function PageExamen() {
         <p className="surtitre">Étape 2</p>
         <h1>Examen</h1>
         <p className="intro">
-          {NB_QUESTIONS} questions : des questions à choix de réponses et des mises en situation. Il faut {NOTE_PASSAGE} % pour réussir
+          {NB_QUESTIONS} questions : des questions à choix et des mises en situation. Pour réussir, il faut {NOTE_PASSAGE} %
           ({Math.ceil((NB_QUESTIONS * NOTE_PASSAGE) / 100)} bonnes réponses sur {NB_QUESTIONS}). Tu vois la correction à la fin. Tu peux recommencer autant de fois que tu veux.
         </p>
         {progres.meilleureNoteExamen !== null && (

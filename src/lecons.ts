@@ -36,41 +36,41 @@ export function lecons(r: Regles): Lecon[] {
       id: 'marqueur',
       poste: 'Marqueuse / Marqueur',
       icone: '✎',
-      role: 'Tu tiens la feuille de match. C’est le document officiel du match : ce qui est écrit dessus compte.',
+      role: 'Tu remplis la feuille de match. C’est la feuille officielle : ce qui est écrit dessus compte.',
       blocs: [
         { titre: 'Avant le match', zone: 'entete', points: [
           'Remplis le haut de la feuille : ligue, catégorie, niveau, lieu, date et heure de début.',
           'Écris le nom des deux équipes : l’équipe visiteuse en haut, l’équipe locale en bas.',
-          'Avec l’entraîneuse ou l’entraîneur de chaque équipe, vérifie la liste de l’équipe et les numéros de maillot.',
+          'Vérifie la liste de l’équipe et les numéros de maillot avec l’entraîneuse ou l’entraîneur de chaque équipe.',
         ] },
         { titre: 'À chaque panier', zone: 'pointage', points: [
-          'Dans le pointage cumulatif, écris le nouveau pointage de l’équipe.',
+          'Écris le nouveau pointage de l’équipe dans le pointage cumulatif.',
           'Sous ce pointage, écris le numéro de la joueuse ou du joueur qui a marqué.',
           'Ajoute aussi les points sur sa ligne, dans la case du bon quart.',
-          'Utilise les signes demandés par le tournoi pour 1, 2 et 3 points. Demande-les à l’arbitre avant le match.',
+          'Pour 1, 2 et 3 points, utilise les signes demandés par le tournoi. Demande-les à l’arbitre avant le match.',
         ] },
         { titre: 'À chaque faute', zone: 'fautes-equipe', points: [
           'Écris la faute dans la case « Fautes » de la joueuse ou du joueur.',
-          'Barre aussi la prochaine case libre des fautes d’équipe, pour le quart en cours.',
+          'Barre aussi la prochaine case libre des fautes d’équipe, dans le quart en cours.',
           `Préviens l’arbitre ${sortie}.`,
           `Préviens aussi l’arbitre ${bonus}.`,
         ] },
         { titre: 'À chaque temps mort', zone: 'temps-morts', points: [
           'Barre la prochaine case libre de temps mort de la bonne équipe, dans la bonne demie.',
-          `Cases sur la feuille : ${val(r.tempsMorts1reDemie)} en 1re demie, ${val(r.tempsMorts2eDemie)} en 2e demie, ${val(r.tempsMortsProlongation)} par prolongation.`,
+          `Nombre de cases sur la feuille : ${val(r.tempsMorts1reDemie)} en 1re demie, ${val(r.tempsMorts2eDemie)} en 2e demie, ${val(r.tempsMortsProlongation)} par prolongation.`,
         ] },
         { titre: 'À la fin', zone: 'signatures', points: [
-          'Fais les totaux de chaque quart, puis le pointage de chaque demie.',
+          'Additionne les points de chaque quart. Écris ensuite le pointage de chaque demie.',
           'Écris le pointage final et l’équipe gagnante.',
           'Signe la feuille. Fais-la signer aussi par la personne au chronomètre, par les arbitres et par les entraîneurs.',
           'Si tu te trompes, barre proprement et préviens l’arbitre. N’efface jamais en cachette.',
         ] },
       ],
       quiz: [
-        { question: 'Le no 12 de l’équipe locale marque 2 points. Le pointage local passe de 14 à 16. Que fais-tu dans le pointage cumulatif ?',
+        { question: 'Le no 12 de l’équipe locale marque 2 points. Son équipe passe de 14 à 16 points. Que fais-tu dans le pointage cumulatif ?',
           choix: ['J’écris 16 et je mets 12 sous le 16.', 'J’écris 2 sous le 12.', 'Rien : l’aide-marqueuse ou l’aide-marqueur s’en occupe.'],
           bonne: 0,
-          explication: 'On écrit toujours le nouveau pointage de l’équipe (16). Dessous, on met le numéro de la joueuse ou du joueur qui a marqué (12).' },
+          explication: 'Tu écris toujours le nouveau pointage de l’équipe (16). Dessous, tu mets le numéro de la personne qui a marqué (12).' },
         { question: 'Une faute est sifflée contre le no 7 de l’équipe visiteuse, au 2e quart. Où l’écris-tu ?',
           choix: ['Seulement dans la case du no 7.', 'Dans la case du no 7 ET dans les fautes d’équipe du 2e quart.', 'Seulement dans les fautes d’équipe.'],
           bonne: 1,
@@ -78,7 +78,7 @@ export function lecons(r: Regles): Lecon[] {
         { question: 'Le tableau d’affichage et la feuille de match ne montrent pas le même pointage. Lequel compte ?',
           choix: ['Le tableau d’affichage.', 'La feuille de match : on vérifie et on prévient l’arbitre.', 'Celui que l’entraîneuse ou l’entraîneur préfère.'],
           bonne: 1,
-          explication: 'La feuille de match est le document officiel. On cherche l’erreur avec le pointage cumulatif et on prévient l’arbitre.' },
+          explication: 'La feuille de match est la feuille officielle. Cherche l’erreur dans le pointage cumulatif, puis préviens l’arbitre.' },
       ],
     },
     {
@@ -92,7 +92,7 @@ export function lecons(r: Regles): Lecon[] {
           'Mets le tableau à zéro et vérifie qu’il marche.',
         ] },
         { titre: 'Pendant le match', zone: 'pointage', points: [
-          'À chaque panier, dis à voix haute le numéro et les points à la marqueuse ou au marqueur (ex. : « no 12, 2 points »).',
+          'À chaque panier, dis à voix haute le numéro et les points à la marqueuse ou au marqueur. Ex. : « no 12, 2 points ».',
           'Mets le pointage à jour sur le tableau.',
           'Mets aussi à jour les fautes d’équipe et le quart.',
           'Vérifie souvent que le tableau et la feuille montrent la même chose.',
@@ -107,7 +107,7 @@ export function lecons(r: Regles): Lecon[] {
         { question: 'Le tableau affiche 22-18, mais la feuille dit 22-20. Que fais-tu ?',
           choix: ['Je corrige le tableau sans rien dire.', 'Je préviens la marqueuse ou le marqueur. On vérifie la feuille, puis on prévient l’arbitre.', 'J’attends la fin du match.'],
           bonne: 1,
-          explication: 'On ne corrige jamais en cachette. On vérifie ensemble avec le pointage cumulatif, puis l’arbitre décide.' },
+          explication: 'Ne corrige jamais en cachette. Vérifiez ensemble le pointage cumulatif. Ensuite, l’arbitre décide.' },
         { question: 'Pourquoi dire le numéro à voix haute après un panier ?',
           choix: ['Pour être d’accord avec la marqueuse ou le marqueur sur qui a marqué.', 'Pour encourager la joueuse ou le joueur.', 'Ça ne sert à rien.'],
           bonne: 0,
@@ -126,19 +126,19 @@ export function lecons(r: Regles): Lecon[] {
       blocs: [
         { titre: 'Avant le match', points: [
           'Vérifie que le chronomètre et la sirène marchent.',
-          `Connais la durée d’un quart : ${val(r.dureeQuart, 'minutes')}. Durée d’une prolongation : ${val(r.dureeProlongation, 'minutes')}.`,
+          `Retiens la durée d’un quart : ${val(r.dureeQuart, 'minutes')}. Et celle d’une prolongation : ${val(r.dureeProlongation, 'minutes')}.`,
           'Présente-toi à l’arbitre et demande-lui ses signaux.',
         ] },
         { titre: 'Pendant le match', points: [
           'Arrête le chronomètre à chaque coup de sifflet de l’arbitre.',
-          'Redémarre-le au moment prévu par le règlement. En cas de doute, demande à l’arbitre avant le match.',
+          'Redémarre-le au moment prévu par le règlement. Pose tes questions à l’arbitre avant le match.',
           r.chronoArreteFin
             ? `Après un panier : ${r.chronoArreteFin}`
             : `Après un panier, le chronomètre s’arrête ou non, ${SELON}.`,
           'Garde les yeux sur l’arbitre, pas sur le ballon.',
         ] },
         { titre: 'Temps morts et fins de quart', zone: 'temps-morts', points: [
-          'Pendant un temps mort, compte sa durée. Préviens quand il se termine.',
+          'Pendant un temps mort, compte le temps. Préviens quand il est fini.',
           'À la fin de chaque quart, la sirène sonne toute seule. Si elle ne sonne pas, préviens l’arbitre tout de suite.',
         ] },
       ],
@@ -154,7 +154,7 @@ export function lecons(r: Regles): Lecon[] {
         { question: 'Tu as raté un coup de sifflet et le chronomètre a continué. Que fais-tu ?',
           choix: ['Je ne dis rien.', 'J’enlève des secondes moi-même.', 'J’arrête le chronomètre et je préviens l’arbitre. C’est l’arbitre qui décide.'],
           bonne: 2,
-          explication: 'Une erreur, ça arrive. On prévient l’arbitre, qui décide s’il faut corriger le temps.' },
+          explication: 'Une erreur, ça arrive. Préviens l’arbitre. C’est l’arbitre qui décide s’il faut corriger le temps.' },
       ],
     },
     {
@@ -168,14 +168,14 @@ export function lecons(r: Regles): Lecon[] {
           ? `On ne sait pas encore si ce tournoi utilise le chronomètre des tirs (${SELON}).`
           : undefined,
       blocs: [
-        { titre: 'Le principe', points: [
+        { titre: 'Comment ça marche', points: [
           `Quand une équipe prend le ballon, elle a ${tir} pour tirer.`,
-          'Démarre le chronomètre des tirs quand une équipe prend le contrôle du ballon.',
+          'Démarre le chronomètre des tirs quand une équipe prend le ballon.',
           'Arrête-le quand l’arbitre siffle.',
         ] },
         { titre: 'Remettre le chronomètre au départ', points: [
           'Remets le chronomètre des tirs au départ quand l’autre équipe prend le ballon.',
-          `Pour les autres cas (ballon qui touche l’anneau, fautes…), c’est ${SELON}. Demande-les à l’arbitre.`,
+          `Pour les autres cas (ballon qui touche l’anneau, fautes…), c’est ${SELON}. Pose la question à l’arbitre.`,
         ] },
         { titre: 'Quand il arrive à zéro', points: [
           'La sirène du chronomètre des tirs sonne.',
@@ -206,12 +206,12 @@ export const MOTS: [string, string][] = [
   ['Pointage cumulatif', 'La grande grille de chiffres au milieu de la feuille. On y suit le pointage de chaque équipe, panier après panier.'],
   ['Quart', 'Une des 4 parties du match.'],
   ['Demie', 'La moitié du match. La 1re demie, ce sont les 1er et 2e quarts. La 2e demie, ce sont les 3e et 4e quarts.'],
-  ['Prolongation', 'Du temps de jeu ajouté quand le pointage est égal à la fin du match.'],
+  ['Prolongation', 'Du temps de jeu en plus, quand les deux équipes sont à égalité à la fin du match.'],
   ['Temps mort', 'Une courte pause demandée par une équipe.'],
   ['Faute d’équipe', 'Chaque faute d’une joueuse ou d’un joueur compte aussi pour son équipe.'],
   ['Lancer franc', 'Un tir sans défense, donné après certaines fautes. Il vaut 1 point.'],
-  ['Équipe locale', 'L’équipe qui reçoit le match, souvent dans son école.'],
+  ['Équipe locale', 'L’équipe qui joue chez elle, souvent dans son école.'],
   ['Équipe visiteuse', 'L’équipe qui vient jouer chez l’autre.'],
   ['Chronomètre des tirs', 'Le petit chronomètre qui compte le temps qu’une équipe a pour tirer.'],
-  ['Table de marque', 'La table au bord du terrain où travaillent les personnes à la feuille, au tableau et aux chronomètres.'],
+  ['Table de marque', 'La table au bord du terrain. On y tient la feuille de match, le tableau d’affichage et les chronomètres.'],
 ]

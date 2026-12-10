@@ -24,7 +24,7 @@ function FeuillePratique({ prenom, tournoi }: { prenom: string; tournoi: string 
         <span>Match : ____________ contre ____________</span>
       </div>
       <p className="fp-consigne">
-        Formatrice ou formateur : cochez les compétences observées pendant le match, seulement pour les postes essayés.
+        Formatrice ou formateur : cochez les compétences vues pendant le match. Remplissez seulement les postes essayés.
       </p>
       {competences(regles).map((g) => (
         <table key={g.id} className="fp-table">

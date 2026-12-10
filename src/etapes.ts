@@ -15,9 +15,9 @@ export const ETAPES: Section[] = [
   { chemin: '/examen', numero: 2, titre: 'Examen', court: 'Examen', icone: '✓',
     resume: '15 questions, avec la correction et les explications. Il faut 80 % pour réussir. Tu peux recommencer.' },
   { chemin: '/pratique', numero: 3, titre: 'Pratique au tournoi', court: 'Pratique', icone: '★',
-    resume: 'Une feuille de compétences à imprimer. Ta formatrice ou ton formateur la signe pendant un vrai match.' },
+    resume: 'Une feuille de compétences à imprimer. Pendant un vrai match, ta formatrice ou ton formateur la remplit et la signe.' },
   { chemin: '/attestation', numero: 4, titre: 'Attestation', court: 'Attestation', icone: '◆',
-    resume: 'Ton attestation en PDF, quand l’examen et la pratique sont réussis.' },
+    resume: 'Quand l’examen et la pratique sont réussis, tu télécharges ton attestation en PDF.' },
 ]
 
 export const OUTILS: Section[] = [

@@ -62,7 +62,7 @@ function Accueil() {
           <span>APPRENDS.</span> <span>PRATIQUE.</span> <span className="orange">RÉUSSIS.</span>
         </p>
         <p className="intro">
-          La formation gratuite pour travailler à la table de marque pendant les tournois scolaires de basketball.
+          Apprends à travailler à la table de marque pendant les tournois scolaires de basketball. C’est gratuit.
         </p>
         <label className="prenom">
           Ton prénom
