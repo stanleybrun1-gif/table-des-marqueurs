@@ -57,7 +57,7 @@ export async function telechargerAttestation(i: InfosAttestation) {
   doc.text('TABLE DES MARQUEURS', 38, 14)
   doc.setFont('helvetica', 'normal')
   doc.setFontSize(10)
-  doc.text(propre('Parcours Renaissance Montréal (OBNL)'), 38, 20.5)
+  doc.text(propre('Parcours Basketball'), 38, 20.5)
 
   // Corps
   doc.setTextColor(...ORANGE)

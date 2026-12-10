@@ -13,7 +13,7 @@ function FeuillePratique({ prenom, tournoi }: { prenom: string; tournoi: string 
       <div className="fp-entete">
         <div>
           <strong>PRATIQUE À LA TABLE DE MARQUE</strong>
-          <small>Table des marqueurs — Parcours Renaissance Montréal</small>
+          <small>Table des marqueurs — Parcours Basketball</small>
         </div>
         <span className="fp-ballon">●</span>
       </div>

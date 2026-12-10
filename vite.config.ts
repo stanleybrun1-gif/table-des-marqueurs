@@ -11,7 +11,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icone.svg', 'apple-touch-icon.png'],
       manifest: {
-        name: 'Table des marqueurs — Parcours Renaissance Montréal',
+        name: 'Table des marqueurs — Parcours Basketball',
         short_name: 'Table de marque',
         description: 'Formation gratuite à la table de marque de basketball. Apprends. Pratique. Réussis.',
         lang: 'fr-CA',

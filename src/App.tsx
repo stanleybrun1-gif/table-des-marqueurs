@@ -23,7 +23,7 @@ function Entete() {
         <span className="ballon" aria-hidden>●</span>
         <span>
           <strong>Table des marqueurs</strong>
-          <small>Parcours Renaissance Montréal</small>
+          <small>Parcours Basketball</small>
         </span>
       </Link>
     </header>
