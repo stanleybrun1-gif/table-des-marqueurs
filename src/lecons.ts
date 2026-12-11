@@ -47,7 +47,7 @@ export function lecons(r: Regles): Lecon[] {
           'Écris le nouveau pointage de l’équipe dans le pointage cumulatif.',
           'Sous ce pointage, écris le numéro de la joueuse ou du joueur qui a marqué.',
           'Ajoute aussi les points sur sa ligne, dans la case du bon quart.',
-          'Lancer franc réussi : fais un cercle plein (●) sur sa ligne, dans la case du bon quart.',
+          'Lancer franc : fais un cercle sur sa ligne, dans la case du bon quart. Cercle plein (●) s’il est réussi, cercle vide (○) s’il est raté.',
           'Pour 2 et 3 points, utilise les signes demandés par le tournoi. Demande-les à l’arbitre avant le match.',
         ] },
         { titre: 'À chaque faute', zone: 'fautes-equipe', points: [
