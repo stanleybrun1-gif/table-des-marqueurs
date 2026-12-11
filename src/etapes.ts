@@ -13,7 +13,7 @@ export const ETAPES: Section[] = [
   { chemin: '/lecons', numero: 1, titre: 'Leçons', court: 'Leçons', icone: '✎',
     resume: 'Les 4 postes de la table de marque : feuille de match, tableau d’affichage, chronomètre du match et chronomètre des tirs.' },
   { chemin: '/examen', numero: 2, titre: 'Examen', court: 'Examen', icone: '✓',
-    resume: '15 questions, avec la correction et les explications. Il faut 80 % pour réussir. Tu peux recommencer.' },
+    resume: '25 questions sur les leçons et les signes des arbitres. Il faut 80 % pour réussir. À la fin, tu vois la correction. Tu peux recommencer.' },
   { chemin: '/pratique', numero: 3, titre: 'Pratique au tournoi', court: 'Pratique', icone: '★',
     resume: 'Une feuille de compétences à imprimer. Pendant un vrai match, ta formatrice ou ton formateur la remplit et la signe.' },
   { chemin: '/attestation', numero: 4, titre: 'Attestation', court: 'Attestation', icone: '◆',
@@ -23,4 +23,6 @@ export const ETAPES: Section[] = [
 export const OUTILS: Section[] = [
   { chemin: '/regles', titre: 'Règles du tournoi', court: 'Règles', icone: '⚙',
     resume: 'Durée des quarts, fautes, temps morts, chronomètre des tirs : à remplir avec le règlement du tournoi scolaire.' },
+  { chemin: '/signes', titre: 'Signes des arbitres', court: 'Signes', icone: '✋',
+    resume: 'Les gestes de l’arbitre vers la table, en dessins. Et ce que tu fais quand tu les vois.' },
 ]

@@ -242,3 +242,13 @@
 .mots dl { margin: 0 0 12px; display: grid; gap: 10px; }
 .mots dt { font-weight: 800; }
 .mots dd { margin: 2px 0 0; color: var(--gris-texte); line-height: 1.45; }
+
+/* Signes des arbitres */
+.signes-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 12px; }
+.signe-carte { display: grid; grid-template-columns: 96px 1fr; gap: 12px; align-items: start; background: var(--noir-2); border: 1px solid var(--gris); border-radius: 16px; padding: 14px; }
+.signe-carte h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.signe-dessin { width: 96px; height: auto; color: var(--blanc); }
+.signe-etiquette { fill: var(--orange); font-size: 15px; font-weight: 900; }
+.signe-geste { margin: 0 0 8px; color: var(--gris-texte); line-height: 1.4; font-size: 0.92rem; }
+.signe-table { margin: 0; line-height: 1.4; font-size: 0.92rem; }
+.signe-table b { color: var(--orange); }

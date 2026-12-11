@@ -17,6 +17,7 @@ export function competences(r: Regles): GroupeCompetences[] {
       'Écrit chaque panier dans le pointage cumulatif, avec le bon numéro.',
       'Écrit chaque faute pour la joueuse ou le joueur ET pour l’équipe.',
       'Barre les temps morts de la bonne équipe, dans la bonne demie.',
+      'Dit à l’entraîneuse ou à l’entraîneur quand une joueuse ou un joueur a 4 fautes.',
       'Prévient l’arbitre quand une joueuse ou un joueur atteint le maximum de fautes.',
       'Fait les totaux, le pointage final et fait signer la feuille.',
     ] },

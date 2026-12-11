@@ -26,8 +26,8 @@ export const REGLES_FEUILLE_RSEQ: Regles = {
   nbQuarts: 4,
   dureeQuart: null,
   dureeProlongation: null,
-  fautesJoueurMax: null,
-  fautesEquipeBonus: null,
+  fautesJoueurMax: 5, // confirmé par l'utilisateur (coach), 2026-12-11
+  fautesEquipeBonus: 5, // confirmé par l'utilisateur (coach), 2026-12-11 : à 5 fautes d'équipe, l'autre équipe est en bonus
   tempsMorts1reDemie: 2,
   tempsMorts2eDemie: 3,
   tempsMortsProlongation: 1,
@@ -47,7 +47,13 @@ function lire(): Regles {
   const base = estExemple() ? reglesExemple() : REGLES_FEUILLE_RSEQ
   try {
     const brut = stockage().getItem(cle())
-    return brut ? { ...base, ...JSON.parse(brut) } : base
+    const r: Regles = brut ? { ...base, ...JSON.parse(brut) } : base
+    // Une ancienne sauvegarde vide ne doit pas effacer les chiffres confirmés par l'utilisateur.
+    return {
+      ...r,
+      fautesJoueurMax: r.fautesJoueurMax ?? base.fautesJoueurMax,
+      fautesEquipeBonus: r.fautesEquipeBonus ?? base.fautesEquipeBonus,
+    }
   } catch {
     return base
   }

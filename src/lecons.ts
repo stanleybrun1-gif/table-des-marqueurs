@@ -47,14 +47,18 @@ export function lecons(r: Regles): Lecon[] {
           'Écris le nouveau pointage de l’équipe dans le pointage cumulatif.',
           'Sous ce pointage, écris le numéro de la joueuse ou du joueur qui a marqué.',
           'Ajoute aussi les points sur sa ligne, dans la case du bon quart.',
-          'Lancer franc : fais un cercle sur sa ligne, dans la case du bon quart. Cercle plein (●) s’il est réussi, cercle vide (○) s’il est raté.',
+          'Pour un lancer franc, fais un cercle sur sa ligne, dans la case du quart : plein (●) s’il est réussi, vide (○) s’il est raté.',
           'Pour 2 et 3 points, utilise les signes demandés par le tournoi. Demande-les à l’arbitre avant le match.',
         ] },
         { titre: 'À chaque faute', zone: 'fautes-equipe', points: [
           'Écris la faute dans la case « Fautes » de la joueuse ou du joueur.',
           'Barre aussi la prochaine case libre des fautes d’équipe, dans le quart en cours.',
+          'Quand une joueuse ou un joueur a 3 fautes, tu peux le dire à son entraîneuse ou à son entraîneur.',
+          'Quand une joueuse ou un joueur a 4 fautes, dis-le obligatoirement à son entraîneuse ou à son entraîneur.',
           `Préviens l’arbitre ${sortie}.`,
+          'Elle ou il ne peut plus jouer ce match et reste sur le banc. Son entraîneuse ou son entraîneur fait un changement.',
           `Préviens aussi l’arbitre ${bonus}.`,
+          'Ensuite, chaque nouvelle faute individuelle de cette équipe donne des lancers francs : on dit que l’autre équipe est « en bonus ».',
         ] },
         { titre: 'À chaque temps mort', zone: 'temps-morts', points: [
           'Barre la prochaine case libre de temps mort de la bonne équipe, dans la bonne demie.',
@@ -63,7 +67,7 @@ export function lecons(r: Regles): Lecon[] {
         { titre: 'À la fin', zone: 'signatures', points: [
           'Additionne les points de chaque quart. Écris ensuite le pointage de chaque demie.',
           'Écris le pointage final et l’équipe gagnante.',
-          'Signe la feuille. Fais-la signer aussi par la personne au chronomètre, par les arbitres et par les entraîneurs.',
+          'Signe la feuille. Fais-la signer aussi par la personne au chronomètre, par les arbitres et par l’entraîneuse ou l’entraîneur de chaque équipe.',
           'Si tu te trompes, barre proprement et préviens l’arbitre. N’efface jamais en cachette.',
         ] },
       ],

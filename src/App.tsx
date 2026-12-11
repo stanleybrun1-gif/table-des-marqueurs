@@ -7,6 +7,7 @@ import { PageRegles } from './pages/Regles'
 import { PageExamen } from './pages/Examen'
 import { PagePratique } from './pages/Pratique'
 import { PageAttestation } from './pages/Attestation'
+import { PageSignes } from './pages/Signes'
 import { estExemple, ouvrirExemple, quitterExemple } from './exemple'
 import './App.css'
 
@@ -133,6 +134,7 @@ export default function App() {
         <Route path="/examen" element={<PageExamen />} />
         <Route path="/pratique" element={<PagePratique />} />
         <Route path="/attestation" element={<PageAttestation />} />
+        <Route path="/signes" element={<PageSignes />} />
         <Route path="*" element={<Accueil />} />
       </Routes>
       <MenuBas />

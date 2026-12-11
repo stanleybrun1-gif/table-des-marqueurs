@@ -27,7 +27,7 @@ export function quitterExemple() {
 export const PROGRES_EXEMPLE: Progres = {
   prenom: 'Maya',
   leconsFinies: ['marqueur', 'aide-marqueur', 'chronometreur', 'operateur-24'],
-  meilleureNoteExamen: 87,
+  meilleureNoteExamen: 88,
   pratiqueValidee: true,
   formateur: 'Mme Exemple',
   datePratique: '2026-12-13',
