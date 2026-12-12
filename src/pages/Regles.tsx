@@ -7,7 +7,7 @@ const NOMBRES: ChampNombre[] = [
   { cle: 'dureeQuart', titre: 'Durée d’un quart', unite: 'minutes' },
   { cle: 'dureeProlongation', titre: 'Durée d’une prolongation', unite: 'minutes' },
   { cle: 'fautesJoueurMax', titre: 'Nombre de fautes pour sortir du match', unite: 'fautes', aide: 'Dans nos tournois : 5 fautes.' },
-  { cle: 'fautesEquipeBonus', titre: 'Fautes d’équipe (dans un quart) pour que l’autre équipe soit en bonus', unite: 'fautes', aide: 'Dans nos tournois : 5 fautes d’équipe dans un quart.' },
+  { cle: 'fautesEquipeBonus', titre: 'À quelle faute d’équipe (dans un quart) l’autre équipe est en bonus', unite: 'e faute', aide: 'Dans nos tournois : à partir de la 6e faute d’équipe dans un quart.' },
   { cle: 'tempsMorts1reDemie', titre: 'Temps morts en 1re demie', unite: 'par équipe', aide: 'La feuille RSEQ a 2 cases.' },
   { cle: 'tempsMorts2eDemie', titre: 'Temps morts en 2e demie', unite: 'par équipe', aide: 'La feuille RSEQ a 3 cases.' },
   { cle: 'tempsMortsProlongation', titre: 'Temps morts par prolongation', unite: 'par équipe', aide: 'La feuille RSEQ a 1 case.' },

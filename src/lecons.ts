@@ -28,7 +28,7 @@ export function lecons(r: Regles): Lecon[] {
     : `quand une joueuse ou un joueur atteint ${r.fautesJoueurMax} fautes`
   const bonus = r.fautesEquipeBonus === null
     ? `quand une équipe atteint le nombre de fautes d’équipe prévu (${SELON})`
-    : `quand une équipe atteint ${r.fautesEquipeBonus} fautes d’équipe dans un quart`
+    : `quand une équipe fait sa ${r.fautesEquipeBonus}e faute d’équipe dans un quart`
   const tir = r.dureeTir === null ? `le temps prévu (${SELON})` : `${r.dureeTir} secondes`
 
   return [
@@ -58,7 +58,7 @@ export function lecons(r: Regles): Lecon[] {
           `Préviens l’arbitre ${sortie}.`,
           'Elle ou il ne peut plus jouer ce match et reste sur le banc. Son entraîneuse ou son entraîneur fait un changement.',
           `Préviens aussi l’arbitre ${bonus}.`,
-          'Ensuite, chaque nouvelle faute individuelle de cette équipe donne des lancers francs : on dit que l’autre équipe est « en bonus ».',
+          'À partir de cette faute, chaque faute individuelle de cette équipe donne des lancers francs : on dit que l’autre équipe est « en bonus ».',
         ] },
         { titre: 'À chaque temps mort', zone: 'temps-morts', points: [
           'Barre la prochaine case libre de temps mort de la bonne équipe, dans la bonne demie.',

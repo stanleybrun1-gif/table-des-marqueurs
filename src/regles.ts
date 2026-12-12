@@ -27,7 +27,7 @@ export const REGLES_FEUILLE_RSEQ: Regles = {
   dureeQuart: null,
   dureeProlongation: null,
   fautesJoueurMax: 5, // confirmé par l'utilisateur (coach), 2026-12-11
-  fautesEquipeBonus: 5, // confirmé par l'utilisateur (coach), 2026-12-11 : à 5 fautes d'équipe, l'autre équipe est en bonus
+  fautesEquipeBonus: 6, // confirmé par l'utilisateur (coach), 2026-12-11 : le bonus est actif à partir de la 6e faute d'équipe
   tempsMorts1reDemie: 2,
   tempsMorts2eDemie: 3,
   tempsMortsProlongation: 1,

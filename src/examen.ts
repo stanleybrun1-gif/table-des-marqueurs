@@ -86,7 +86,7 @@ export const BANQUE: QuestionExamen[] = [
     explication: 'À 5 fautes, la joueuse ou le joueur ne peut plus jouer ce match et reste sur le banc. Son entraîneuse ou son entraîneur fait un changement.' },
   { type: 'situation', question: 'L’équipe visiteuse a déjà 5 fautes d’équipe dans ce quart. Le no 6 de l’équipe visiteuse fait une faute. Que se passe-t-il ?',
     bonne: 'L’équipe locale est en bonus : il y a des lancers francs.', mauvaises: ['Rien de spécial : le jeu reprend comme d’habitude.', 'L’équipe visiteuse perd un de ses temps morts.', 'Le no 6 doit sortir du match tout de suite.'],
-    explication: 'À 5 fautes d’équipe, l’autre équipe est en bonus. Chaque nouvelle faute individuelle donne des lancers francs.' },
+    explication: 'C’est la 6e faute d’équipe de l’équipe visiteuse dans ce quart. À partir de la 6e faute d’équipe, l’autre équipe est en bonus : chaque faute individuelle donne des lancers francs.' },
   // Ajoutées le 2026-12-11 : cercles des lancers francs (confirmés par l'utilisateur), postes, signes des arbitres (FIBA).
   { type: 'situation', question: 'Tu es marqueuse ou marqueur. Le no 4 réussit un lancer franc au 2e quart. Que fais-tu sur sa ligne ?',
     bonne: 'Je fais un cercle plein (●) dans la case du 2e quart.', mauvaises: ['Je fais un cercle vide (○) dans la case du 2e quart.', 'J’écris 2 dans la case du 4e quart.', 'Rien : le pointage cumulatif suffit.'],
